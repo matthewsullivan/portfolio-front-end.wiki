@@ -32,7 +32,7 @@ Empty `public` directory
 
     $ find public -mindepth 1 -delete
 
-Copy build to public folder for Passenger
+Copy build to `public` directory for Passenger
 
     $ cp -a build/. public/
 
