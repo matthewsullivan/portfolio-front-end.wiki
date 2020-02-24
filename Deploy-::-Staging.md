@@ -24,9 +24,9 @@ Install project dependencies
 
 ## Build
 
-Build app for deployment
+Remove old build and build new app for deployment
 
-    $ npm run build:staging
+    $ rm -rf build/ && npm run build:staging
 
 Empty `public` directory
 
