@@ -28,14 +28,6 @@ Remove old build and build new app for deployment
 
     $ rm -rf build/ && npm run build:staging
 
-Empty `public` directory
-
-    $ find public -mindepth 1 -delete
-
-Copy build to `public` directory for Passenger
-
-    $ cp -a build/. public/
-
 ## Server
 
 Set environments
