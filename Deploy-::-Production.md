@@ -1,0 +1,39 @@
+## VPS
+
+SSH
+
+    $ ssh [user]@[SERVER_IP_ADDRESS]
+
+Stop PM2
+
+    $ pm2 kill
+
+## Update
+
+Verify `master` branch
+
+    $ git branch
+
+Fetch changes
+
+    $ git pull
+
+Install project dependencies
+
+    $ rm -rf package-lock.json && rm -rf node_modules && npm install
+
+## Build
+
+Build new app for deployment
+
+    $ npm run build:staging
+
+## Server
+
+Update server credentials
+
+    $ vim ecosystem.config.js
+    
+Start Server
+
+    $ pm2 start ecosystem.config.js --env production
