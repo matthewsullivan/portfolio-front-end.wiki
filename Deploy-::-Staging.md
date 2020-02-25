@@ -30,14 +30,10 @@ Remove old build and build new app for deployment
 
 ## Server
 
-Set environments
-
-    $ export NODE_ENV=staging
-
 Update server credentials
 
     $ vim ecosystem.config.js
     
 Start Server
 
-    $ pm2 start ecosystem.config.js
+    $ pm2 start ecosystem.config.js --env staging
