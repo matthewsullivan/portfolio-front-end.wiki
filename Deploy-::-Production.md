@@ -34,6 +34,6 @@ Update server credentials
 
     $ vim ecosystem.config.js
     
-Start Server
+Start server
 
     $ pm2 start ecosystem.config.js --env production
