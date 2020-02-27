@@ -2,7 +2,7 @@
 
 SSH
 
-    $ ssh [user]@[SERVER_IP_ADDRESS]
+    $ ssh [USER]@[SERVER_IP_ADDRESS]
 
 Stop PM2
 
