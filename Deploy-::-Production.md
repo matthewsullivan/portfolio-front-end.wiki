@@ -26,7 +26,7 @@ Install project dependencies
 
 Build new app for deployment
 
-    $ npm run build:staging
+    $ npm run build
 
 ## Server
 
