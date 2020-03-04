@@ -1,3 +1,13 @@
+## Proxy server
+
+Proxy URL
+
+    http://matthewsullivan.media/
+
+Port number
+
+    8888
+
 ## VPS
 
 SSH
@@ -6,7 +16,7 @@ SSH
 
 Stop PM2
 
-    $ pm2 kill
+    $ pm2 stop production
 
 ## Update
 
@@ -14,9 +24,13 @@ Verify `master` branch
 
     $ git branch
 
+Undo unstaged modifications
+
+    $ git checkout .
+
 Fetch changes
 
-    $ git pull
+    $ git pull origin master
 
 Install project dependencies
 
@@ -36,4 +50,4 @@ Update server credentials
     
 Start server
 
-    $ pm2 start ecosystem.config.js
+    $ pm2 start ecosystem.config.js --only production
