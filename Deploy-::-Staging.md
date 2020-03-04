@@ -1,3 +1,13 @@
+## Proxy server
+
+Proxy URL
+
+    http://staging.matthewsullivan.media/
+
+Port number
+
+    8080
+
 ## VPS
 
 SSH
@@ -6,13 +16,17 @@ SSH
 
 Stop PM2
 
-    $ pm2 kill
+    $ pm2 stop staging
 
 ## Update
 
 Verify `develop` branch
 
     $ git branch
+
+Undo unstaged modifications
+
+    $ git checkout .
 
 Fetch changes
 
@@ -32,8 +46,8 @@ Remove old build and build new app for deployment
 
 Update server credentials
 
-    $ vim ecosystem.staging.config.js
+    $ vim ecosystem.config.js
     
 Start server
 
-    $ pm2 start ecosystem.staging.config.js
+    $ pm2 start ecosystem.config.js --only staging
