@@ -32,8 +32,8 @@ Remove old build and build new app for deployment
 
 Update server credentials
 
-    $ vim ecosystem.config.js
+    $ vim ecosystem.staging.config.js
     
 Start server
 
-    $ pm2 start ecosystem.config.js --env staging
+    $ pm2 start ecosystem.staging.config.js
