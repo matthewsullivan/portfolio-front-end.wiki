@@ -14,10 +14,6 @@ SSH
 
     $ ssh [USER]@[SERVER_IP_ADDRESS]
 
-Stop PM2
-
-    $ pm2 stop staging
-
 ## Update
 
 Verify `develop` branch
@@ -48,6 +44,10 @@ Update server credentials
 
     $ vim ecosystem.config.js
     
+Stop PM2
+
+    $ pm2 kill
+    
 Start server
 
-    $ pm2 start ecosystem.config.js --only staging
+    $ pm2 start ecosystem.config.js
