@@ -14,10 +14,6 @@ SSH
 
     $ ssh [USER]@[SERVER_IP_ADDRESS]
 
-Stop PM2
-
-    $ pm2 stop production
-
 ## Update
 
 Verify `master` branch
@@ -47,7 +43,11 @@ Build new app for deployment
 Update server credentials
 
     $ vim ecosystem.config.js
+
+Stop PM2
+
+    $ pm2 kill
     
 Start server
 
-    $ pm2 start ecosystem.config.js --only production
+    $ pm2 start ecosystem.config.js
