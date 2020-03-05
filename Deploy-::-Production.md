@@ -43,11 +43,7 @@ Build new app for deployment
 Update server credentials
 
     $ vim ecosystem.config.js
-
-Stop PM2
-
-    $ pm2 kill
     
-Start server
+Terminate Node processes and start all applications
 
-    $ pm2 start ecosystem.config.js
+    $ pm2 kill && pm2 start ecosystem.config.js
