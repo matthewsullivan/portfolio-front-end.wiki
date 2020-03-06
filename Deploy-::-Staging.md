@@ -46,4 +46,4 @@ Update server credentials
     
 Start application
 
-    $ pm2 start ecosystem.config.js --only staging --env staging
+    $ pm2 start ecosystem.config.js --only staging
