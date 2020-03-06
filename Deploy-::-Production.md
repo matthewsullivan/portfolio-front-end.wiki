@@ -44,6 +44,6 @@ Update server credentials
 
     $ vim ecosystem.config.js
     
-Terminate Node processes and start all applications
+Start application
 
-    $ pm2 kill && pm2 start ecosystem.config.js
+    $ pm2 start ecosystem.config.js --only production --env production
