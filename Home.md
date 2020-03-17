@@ -1,4 +1,4 @@
-<img src="https://static.matthewsullivan.media/logo--circle.png" height="72" width="72">
+<img src="https://static.matthewsullivan.media/logo--circle.png" height="24" width="24">  ![Node.js CI](https://github.com/matthewsullivan/portfolio-front-end/workflows/Node.js%20CI/badge.svg)
 
 https://matthewsullivan.media
 
